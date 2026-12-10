@@ -1,0 +1,9 @@
+symbol,name,sector,price,currency,volatility,avg_volume,market_cap,pe_ratio,dividend_yield,description,logo_url
+RELIANCE.NS,Reliance Industries,Energy,2950.50,INR,0.015,8000000,20000000000000,28.4,0.35,Oil to telecom conglomerate,https://logo.clearbit.com/ril.com
+TCS.NS,Tata Consultancy Services,Technology,4100.00,INR,0.014,2500000,15000000000000,30.2,1.20,IT services and consulting,https://logo.clearbit.com/tcs.com
+HDFCBANK.NS,HDFC Bank,Finance,1680.25,INR,0.016,9000000,12800000000000,19.5,0.85,Private sector bank,https://logo.clearbit.com/hdfcbank.com
+INFY.NS,Infosys Ltd,Technology,1620.75,INR,0.018,6000000,6700000000000,25.1,2.40,IT services exporter,https://logo.clearbit.com/infosys.com
+ITC.NS,ITC Limited,Consumer,455.80,INR,0.012,12000000,5700000000000,26.0,3.10,FMCG and cigarettes,https://logo.clearbit.com/itcportal.com
+TATAMOTORS.NS,Tata Motors,Automotive,780.40,INR,0.025,15000000,2900000000000,12.8,0.30,Automobiles and EVs,https://logo.clearbit.com/tatamotors.com
+NVDA,NVIDIA Corporation,Technology,145.20,USD,0.03,250000000,3500000000000,55.0,0.03,AI and GPU chip designer,https://logo.clearbit.com/nvidia.com
+AVGO,Broadcom Inc,Technology,180.10,USD,0.025,30000000,840000000000,35.0,1.20,Semiconductors and software,https://logo.clearbit.com/broadcom.com

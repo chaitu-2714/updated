@@ -1,0 +1,22 @@
+# Secrets & environment
+.env
+
+# Python / Virtualenv / Caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Local SQLite database (auto-created & seeded on startup)
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/

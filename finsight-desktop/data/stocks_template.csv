@@ -1,0 +1,4 @@
+symbol,name,sector,price,currency,volatility,avg_volume,market_cap,pe_ratio,dividend_yield,description,logo_url
+RELIANCE.NS,Reliance Industries,Energy,1450.00,INR,0.015,8000000,19000,26.5,0.35,Oil to telecom conglomerate,https://logo.clearbit.com/ril.com
+INFY.NS,Infosys Ltd,Technology,1550.00,INR,0.018,6000000,6400,24.0,2.40,IT services exporter,https://logo.clearbit.com/infosys.com
+NVDA,NVIDIA Corporation,Technology,180.00,USD,0.03,250000000,4400,48.0,0.03,AI and GPU chip designer,https://logo.clearbit.com/nvidia.com
